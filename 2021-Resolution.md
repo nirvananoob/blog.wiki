@@ -6,5 +6,6 @@
 * Save 36000 usd base
 * Get married
 * Make 2 presentations
-* Leet code and make 2 interviews
+* Leetcode and make 2 interviews
 * Able to play xun 
+* Make plan for side hustle
