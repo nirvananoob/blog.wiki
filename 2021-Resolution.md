@@ -9,3 +9,4 @@
 * Leetcode and make 2 interviews
 * Able to play xun 
 * Make plan for side hustle
+* Make a meal for parents
