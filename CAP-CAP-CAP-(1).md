@@ -1,4 +1,4 @@
-During the reinvent 2020 AWS announced that S3 deliveries the strong read-after write consistency without sacrificing performance. However the public announcement confused a lot of people including me. The question is wether it contradicts with CAP theorem. 
+During the reinvent 2020 AWS announced that S3 deliveries the strong read-after write consistency without sacrificing performance. However the public announcement confused a lot of people including me. The question is whether it contradicts with CAP theorem. 
 
 Don't have time to dive deep into the question yet(I promise it will be the second page), it inspired me to learn about CAP since I've heard too many people mention about it and quote it too frequently(again, including me even though I think I didn't complete understand the theorem).
 
